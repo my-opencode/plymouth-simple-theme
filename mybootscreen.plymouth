@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=mybootscreen
+Description=a basic Plymouth theme with only background image
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/mybootscreen
+ScriptFile=/usr/share/plymouth/themes/mybootscreen/mybootscreen.script
